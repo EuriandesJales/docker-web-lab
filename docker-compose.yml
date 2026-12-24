@@ -1,9 +1,7 @@
-#version: '3.8'  # Versão da sintaxe do Docker Compos  (Obsoleto)
-
 services:
   # Serviço do MySQL
   mysql:
-    image: mysql:8.0  # Usa imagem oficial do MySQL versão 8
+    image: mysql:8.4  # Usa imagem oficial do MySQL 8.4 (LTS)
     restart: always
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
@@ -14,8 +12,6 @@ services:
       - mysql_data:/var/lib/mysql  # Volume para persistência dos dados do banco
     networks:
       - backend  # Apenas na rede interna, sem exposição externa
-    expose:
-      - "3306"   # Torna a porta visível para outros serviços na rede Docker, mas não para o host
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
       interval: 5s
@@ -24,8 +20,7 @@ services:
 
   # Serviço do WordPress
   wordpress:
-    image: wordpress:apache  # Usa imagem oficial do WordPress com Apache embutido
-    container_name: wordpress
+    image: wordpress:7.2-apache  # Usa imagem oficial do WordPress com Apache embutido
     depends_on:
       mysql:
         condition: service_healthy  # Aguarda MySQL estar pronto

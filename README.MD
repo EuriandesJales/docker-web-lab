@@ -1,6 +1,6 @@
 # Docker Web Lab
 
-Este projeto consiste na orquestração de uma stack Web completa utilizando **Docker Compose** para simular ambientes produtivos.
+Este projeto consiste na orquestração de uma stack Web completa utilizando **Docker Compose** como laboratório de estudo (não está pronta para produção: não inclui HTTPS nem backup, por exemplo).
 
 ## 🚀 O que este laboratório faz:
 *   Sobe uma stack **WordPress** integrada a um banco de dados **MySQL/SQL**.
@@ -9,5 +9,7 @@ Este projeto consiste na orquestração de uma stack Web completa utilizando **D
 
 ## 🛠️ Como usar:
 1.  Clone o repositório.
-2.  Execute `docker-compose up -d`.
-3.  Acesse `localhost:8080` no seu navegador.
+2.  Copie o arquivo de exemplo: `cp .env.example .env`.
+3.  Edite o `.env` e troque as senhas (`MYSQL_PASSWORD` e `WORDPRESS_DB_PASSWORD` precisam ser iguais).
+4.  Execute `docker compose up -d`.
+5.  Acesse `localhost:8080` no seu navegador.
