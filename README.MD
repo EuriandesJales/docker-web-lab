@@ -1,4 +1,4 @@
-# Docker Web Lab
+# CasteloWebDocker
 
 Este projeto consiste na orquestração de uma stack Web completa utilizando **Docker Compose** como laboratório de estudo (não está pronta para produção: não inclui HTTPS nem backup, por exemplo).
 
