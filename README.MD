@@ -1,3 +1,9 @@
+<img src="docs/imagens/banner.webp" alt="CasteloWebDocker" width="100%">
+
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-211A3D?style=flat-square&logo=docker&logoColor=2496ED)
+![WordPress](https://img.shields.io/badge/WordPress-211A3D?style=flat-square&logo=wordpress&logoColor=3858E9)
+![MySQL](https://img.shields.io/badge/MySQL-211A3D?style=flat-square&logo=mysql&logoColor=4479A1)
+
 # CasteloWebDocker
 
 Este projeto consiste na orquestração de uma stack Web completa utilizando **Docker Compose** como laboratório de estudo (não está pronta para produção: não inclui HTTPS nem backup, por exemplo).
